@@ -17,3 +17,7 @@ Currently:
 
 ### How do I change the url of the application?
 Since the states of each webpage are already setup, simply include the attribute 'ui-sref=<stateName>' in the tag for the button to take you to the desired page. This can also be done using the regular <a> tags by setting the href to the stateName.
+
+### Further Documentation
+
+[Angular Ui-Router Quick Reference] (https://github.com/angular-ui/ui-router/wiki/Quick-Reference#ui-view)
